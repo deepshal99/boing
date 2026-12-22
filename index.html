@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"><title>Boing</title><meta name="description" content="Little sports cars, one giant football, three bouncy arenas."><meta name="robots" content="noindex"><meta name="theme-color" content="#8fd3f7"><meta property="og:title" content="Boing"><meta property="og:description" content="Little sports cars, one giant football, three bouncy arenas."><meta property="og:image" content="https://deepshal99.github.io/boing/assets/share.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='15' fill='%23ffc21a'/><circle cx='16' cy='16' r='7' fill='%237a3ff2'/></svg>">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js","three/addons/":"./vendor/addons/"}}</script><link rel="stylesheet" href="style.css"></head><body>
+<canvas id="view" tabindex="0" aria-label="Boing game view"></canvas>
+<div id="load"><i></i></div>
+<div id="hud" hidden><div id="score"><b id="ga">0</b><span id="clock">3:00</span><b id="gb">0</b></div><div id="rep">Replay <kbd>Space</kbd></div>
+<div id="tools"><div id="jump"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="50"/></svg><i><svg viewBox="0 0 52 52"><path d="M26 6 44 28H33v18H19V28H8z"/></svg></i></div><div id="tank"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="50"/><circle id="arc" cx="60" cy="60" r="50" pathLength="100"/></svg><span>Boost</span></div>
+<div id="pow"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="50"/><circle id="parc" cx="60" cy="60" r="50" pathLength="100"/></svg><div id="icon"></div><span id="pname"></span><kbd>E</kbd></div></div><div id="arrow"><svg viewBox="0 0 40 40"><path d="M20 5 34 31Q20 24 6 31Z"/></svg></div></div>
+<div id="stick"><i></i></div><button id="halt" aria-label="Pause"><svg viewBox="0 0 24 24"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button><div id="veil"></div>
+<div id="menu" hidden><div class="rows"><div class="worlds" id="worlds" role="radiogroup" aria-label="Arena"></div><div class="worlds" id="levels" role="radiogroup" aria-label="Rival"></div></div><div class="go"><button class="big" id="play">Play</button><button class="mid" id="solo">Solo</button><button class="mid" id="free">Practice</button></div><button id="who">Credits</button></div>
+<div id="card" hidden><div class="box"><h2 id="ct"></h2><p id="cs"></p><div id="keys"></div><div class="col" id="cb"></div></div></div>
+<div id="tune" hidden></div><div id="fail" hidden></div>
+<script type="module" src="src/main.js"></script></body></html>
